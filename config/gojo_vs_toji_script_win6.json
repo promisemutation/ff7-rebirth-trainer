@@ -1,0 +1,7 @@
+{
+  "package": "gojo-vs-toji-script-win64",
+  "target": "Gojo Vs Toji Ability Test",
+  "version": "v2.7.6",
+  "arch": "x86_64",
+  "salt": "30a345"
+}
